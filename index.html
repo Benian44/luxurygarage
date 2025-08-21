@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Garage | Garage Automobile Haut de Gamme</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://luxurygarage-ci.com/wp-content/uploads/2023/04/viewgarage.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .car-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: scale(1.03);
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-100">
+    <!-- Header -->
+    <header class="bg-black text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-car text-2xl text-amber-500"></i>
+                <h1 class="text-2xl font-bold">LUXURY <span class="text-amber-500">GARAGE</span></h1>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8">
+                <a href="#accueil" class="hover:text-amber-500 transition">Accueil</a>
+                <a href="#vehicules" class="hover:text-amber-500 transition">Véhicules</a>
+                <a href="#services" class="hover:text-amber-500 transition">Services</a>
+                <a href="#pieces" class="hover:text-amber-500 transition">Pièces</a>
+                <a href="#contact" class="hover:text-amber-500 transition">Contact</a>
+            </nav>
+            
+            <div class="flex items-center space-x-4">
+                <a href="tel:+33123456789" class="hidden md:flex items-center hover:text-amber-500">
+                    <i class="fas fa-phone mr-2"></i>
+                    <span>01 23 45 67 89</span>
+                </a>
+                <button id="mobile-menu-button" class="md:hidden text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-black py-4 px-4">
+            <div class="flex flex-col space-y-4">
+                <a href="#accueil" class="hover:text-amber-500 transition">Accueil</a>
+                <a href="#vehicules" class="hover:text-amber-500 transition">Véhicules</a>
+                <a href="#services" class="hover:text-amber-500 transition">Services</a>
+                <a href="#pieces" class="hover:text-amber-500 transition">Pièces</a>
+                <a href="#contact" class="hover:text-amber-500 transition">Contact</a>
+                <a href="tel:+33123456789" class="flex items-center hover:text-amber-500">
+                    <i class="fas fa-phone mr-2"></i>
+                    <span>01 23 45 67 89</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero min-h-screen flex items-center justify-center text-white fade-in">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">L'EXCELLENCE AUTOMOBILE</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Découvrez notre sélection exclusive de véhicules de luxe et bénéficiez d'un service haut de gamme.</p>
+            <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-4">
+                <a href="#vehicules" class="bg-amber-500 hover:bg-amber-600 text-black font-bold py-3 px-8 rounded-full transition duration-300">NOS VÉHICULES</a>
+                <a href="#contact" class="bg-transparent hover:bg-white hover:text-black border-2 border-white font-bold py-3 px-8 rounded-full transition duration-300">NOUS CONTACTER</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">LUXURY GARAGE</h2>
+                    <p class="text-gray-700 mb-6">Fondé par <span class="font-semibold">Millot André Pascal</span>, Luxury Garage est bien plus qu'un simple garage automobile. C'est une destination pour les amateurs de voitures de prestige qui recherchent l'excellence à chaque détail.</p>
+                    <p class="text-gray-700 mb-6">Situé au <span class="font-semibold">boulevard Charles de Gaulle 92</span>, notre établissement allie savoir-faire artisanal et technologies de pointe pour vous offrir une expérience automobile incomparable.</p>
+                    <div class="flex space-x-4">
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <i class="fas fa-car-side text-3xl text-amber-500 mb-2"></i>
+                            <h3 class="font-bold">+200</h3>
+                            <p class="text-sm">Véhicules disponibles</p>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <i class="fas fa-user-tie text-3xl text-amber-500 mb-2"></i>
+                            <h3 class="font-bold">25 ans</h3>
+                            <p class="text-sm">D'expérience</p>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <i class="fas fa-star text-3xl text-amber-500 mb-2"></i>
+                            <h3 class="font-bold">100%</h3>
+                            <p class="text-sm">Satisfaction client</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://luxurygarage-ci.com/wp-content/uploads/2023/04/viewgarage.jpg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vehicles Section -->
+    <section id="vehicules" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">NOTRE COLLECTION EXCLUSIVE</h2>
+                <p class="text-gray-700 max-w-2xl mx-auto">Découvrez notre sélection de véhicules de prestige soigneusement sélectionnés pour leur qualité et leur rareté.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Vehicle 1 -->
+                <div class="car-card bg-white rounded-lg overflow-hidden shadow-lg transition duration-300">
+                    <div class="relative">
+                        <img src="https://images-porsche.imgix.net/-/media/8C675810BA1C4AF0A7702A9A8386A451_B266F850C7284E0BAE22FE29FC9DF598_CZ21V11OX0002-911-turbo-side?w=2560&h=1834&q=45&crop=faces%2Centropy%2Cedges&auto=format" alt="Porsche 911" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 right-4 bg-amber-500 text-black px-3 py-1 rounded-full text-sm font-bold">Nouveau</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Porsche 911 Turbo S</h3>
+                        <div class="flex justify-between items-center mb-4">
+                            <div class="flex space-x-2 text-amber-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-gray-700">2023</span>
+                        </div>
+                        <div class="flex justify-between items-center mb-4">
+                            <div class="flex items-center text-gray-700">
+                                <i class="fas fa-tachometer-alt mr-2"></i>
+                                <span>3,500 km</span>
+                            </div>
+                            <div class="flex items-center text-gray-700">
+                                <i class="fas fa-gas-pump mr-2"></i>
+                                <span>Essence</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold">215,000 €</span>
+                            <button class="bg-black text-white hover:bg-amber-500 hover:text-black px-4 py-2 rounded-full transition duration-300">Détails</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Vehicle 2 -->
+                <div class="car-card bg-white rounded-lg overflow-hidden shadow-lg transition duration-300">
+                    <div class="relative">
+                        <img src="https://carluv.co.uk/wp-content/uploads/2024/11/land-rover-range-rover-suv-petrol-d627cd4b2f12.jpg" alt="Range Rover" class="w-full h-64 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Range Rover Autobiography</h3>
+                        <div class="flex justify-between items-center mb-4">
+                            <div class="flex space-x-2 text-amber-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="text-gray-700">2022</span>
+                        </div>
+                        <div class="flex justify-between items-center mb-4">
+                            <div class="flex items-center text-gray-700">
+                                <i class="fas fa-tachometer-alt mr-2"></i>
+                                <span>12,500 km</span>
+                            </div>
+                            <div class="flex items-center text-gray-700">
+                                <i class="fas fa-gas-pump mr-2"></i>
+                                <span>Diesel</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold">145,000 €</span>
+                            <button class="bg-black text-white hover:bg-amber-500 hover:text-black px-4 py-2 rounded-full transition duration-300">Détails</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Vehicle 3 -->
+                <div class="car-card bg-white rounded-lg overflow-hidden shadow-lg transition duration-300">
+                    <div class="relative">
+                        <img src="https://hips.hearstapps.com/hmg-prod/images/2022-mercedes-benz-s500-4matic-123-1642184026.jpg?crop=0.458xw:0.387xh;0.316xw,0.418xh&resize=1200:*" alt="Mercedes-Benz" class="w-full h-64 object-cover">
+                        <div class="absolute top-4 right-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">Promotion</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Mercedes-Benz S-Class</h3>
+                        <div class="flex justify-between items-center mb-4">
+                            <div class="flex space-x-2 text-amber-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-gray-700">2021</span>
+                        </div>
+                        <div class="flex justify-between items-center mb-4">
+                            <div class="flex items-center text-gray-700">
+                                <i class="fas fa-tachometer-alt mr-2"></i>
+                                <span>18,000 km</span>
+                            </div>
+                            <div class="flex items-center text-gray-700">
+                                <i class="fas fa-gas-pump mr-2"></i>
+                                <span>Hybride</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="text-xl line-through text-gray-500">125,000 €</span>
+                                <span class="text-2xl font-bold ml-2 text-red-500">112,500 €</span>
+                            </div>
+                            <button class="bg-black text-white hover:bg-amber-500 hover:text-black px-4 py-2 rounded-full transition duration-300">Détails</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block bg-black hover:bg-amber-500 text-white hover:text-black font-bold py-3 px-8 rounded-full transition duration-300">VOIR TOUTE NOTRE COLLECTION</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">NOS SERVICES HAUT DE GAMME</h2>
+                <p class="text-gray-700 max-w-2xl mx-auto">Nous offrons une gamme complète de services pour répondre à tous vos besoins automobiles.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-gray-100 rounded-lg p-8 hover:bg-amber-500 hover:text-white transition duration-300 group">
+                    <div class="w-16 h-16 bg-black text-amber-500 rounded-full flex items-center justify-center mb-6 group-hover:bg-white group-hover:text-black">
+                        <i class="fas fa-car text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">VENTE DE VÉHICULES DE LUXE</h3>
+                    <p class="text-gray-700 group-hover:text-white">Notre sélection exclusive de véhicules haut de gamme, soigneusement inspectés et garantis, pour répondre aux exigences des clients les plus prestigieux.</p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-gray-100 rounded-lg p-8 hover:bg-amber-500 hover:text-white transition duration-300 group">
+                    <div class="w-16 h-16 bg-black text-amber-500 rounded-full flex items-center justify-center mb-6 group-hover:bg-white group-hover:text-black">
+                        <i class="fas fa-tools text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">ENTRETIEN & RÉPARATION</h3>
+                    <p class="text-gray-700 group-hover:text-white">Nos techniciens certifiés utilisent des équipements de pointe et des pièces d'origine pour maintenir votre véhicule en parfait état.</p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-gray-100 rounded-lg p-8 hover:bg-amber-500 hover:text-white transition duration-300 group">
+                    <div class="w-16 h-16 bg-black text-amber-500 rounded-full flex items-center justify-center mb-6 group-hover:bg-white group-hover:text-black">
+                        <i class="fas fa-search-dollar text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">EXPERTISE & ÉVALUATION</h3>
+                    <p class="text-gray-700 group-hover:text-white">Notre service d'expertise vous garantit une évaluation précise et transparente de votre véhicule, qu'il s'agisse d'un achat ou d'une vente.</p>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="bg-gray-100 rounded-lg p-8 hover:bg-amber-500 hover:text-white transition duration-300 group">
+                    <div class="w-16 h-16 bg-black text-amber-500 rounded-full flex items-center justify-center mb-6 group-hover:bg-white group-hover:text-black">
+                        <i class="fas fa-key text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">LIVRAISON SUR MESURE</h3>
+                    <p class="text-gray-700 group-hover:text-white">Nous organisons la livraison de votre véhicule partout en France et à l'international, avec des options de transport sécurisé haut de gamme.</p>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="bg-gray-100 rounded-lg p-8 hover:bg-amber-500 hover:text-white transition duration-300 group">
+                    <div class="w-16 h-16 bg-black text-amber-500 rounded-full flex items-center justify-center mb-6 group-hover:bg-white group-hover:text-black">
+                        <i class="fas fa-shield-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">GARANTIES ÉTENDUES</h3>
+                    <p class="text-gray-700 group-hover:text-white">Bénéficiez de garanties prolongées sur vos véhicules pour une tranquillité d'esprit totale, avec des couvertures adaptées à chaque modèle.</p>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="bg-gray-100 rounded-lg p-8 hover:bg-amber-500 hover:text-white transition duration-300 group">
+                    <div class="w-16 h-16 bg-black text-amber-500 rounded-full flex items-center justify-center mb-6 group-hover:bg-white group-hover:text-black">
+                        <i class="fas fa-user-tie text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">CONCIERGERIE AUTOMOBILE</h3>
+                    <p class="text-gray-700 group-hover:text-white">Notre service de conciergerie prend en charge tous vos besoins annexes : assurance, financement, immatriculation, et bien plus encore.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parts Section -->
+    <section id="pieces" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">PIÈCES DÉTACHÉES HAUT DE GAMME</h2>
+                <p class="text-gray-700 max-w-2xl mx-auto">Nous proposons des pièces détachées d'origine pour les marques les plus prestigieuses.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Part 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://www.boutique-accessoires-renault.fr/43028-large_default/jante-alliage-20.jpg" alt="Jantes alu" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Jantes Alliage 20"</h3>
+                        <p class="text-gray-700 mb-4">Jantes en alliage léger pour Porsche, Mercedes, BMW et Audi. Disponibles en plusieurs finitions.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold">1,250 €</span>
+                            <button class="bg-black text-white hover:bg-amber-500 hover:text-black px-4 py-2 rounded-full text-sm transition duration-300">Commander</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Part 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://steven-piece-auto.com/wp-content/uploads/2025/05/IMG_0347.jpeg" alt="Sièges en cuir" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Sièges en Cuir Nappa</h3>
+                        <p class="text-gray-700 mb-4">Kit de reconditionnement complet pour sièges avant et arrière. Plusieurs coloris disponibles.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold">3,500 €</span>
+                            <button class="bg-black text-white hover:bg-amber-500 hover:text-black px-4 py-2 rounded-full text-sm transition duration-300">Commander</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Part 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://www.worldwidestereo.com/cdn/shop/files/1_8614dc16-fff9-4c81-9d7e-c244893da776.jpg?v=1718994904" alt="Système audio" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Système Audio Premium</h3>
+                        <p class="text-gray-700 mb-4">Kit haut de gamme avec amplificateur, haut-parleurs et subwoofer. Compatible avec la plupart des véhicules.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold">2,800 €</span>
+                            <button class="bg-black text-white hover:bg-amber-500 hover:text-black px-4 py-2 rounded-full text-sm transition duration-300">Commander</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Part 4 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXEU_6CrXjTlnBz7AVtQIRRrzh1ftcADm1cFKZ6zQZlxSJsvpdAF0gsTbyr3p7WA-0-oE" alt="Kit carrosserie" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Kit Carrosserie Sport</h3>
+                        <p class="text-gray-700 mb-4">Aileron, bas de caisse et diffuseur en fibre de carbone pour plusieurs modèles de véhicules sportifs.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-bold">4,200 €</span>
+                            <button class="bg-black text-white hover:bg-amber-500 hover:text-black px-4 py-2 rounded-full text-sm transition duration-300">Commander</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block bg-black hover:bg-amber-500 text-white hover:text-black font-bold py-3 px-8 rounded-full transition duration-300">VOIR TOUTES NOS PIÈCES</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-black text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">CE QUE NOS CLIENTS DISENT</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Découvrez les témoignages de nos clients satisfaits par notre expertise et notre service.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card bg-gray-900 rounded-lg p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Jean Dupont</h4>
+                            <div class="flex text-amber-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">"L'achat de ma Ferrari 488 GTB chez Luxury Garage a été une expérience exceptionnelle. Le professionnalisme et l'expertise de l'équipe, notamment de M. Millot, ont rendu le processus fluide et agréable."</p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card bg-gray-900 rounded-lg p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Sophie Martin</h4>
+                            <div class="flex text-amber-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">"Le service après-vente est tout simplement impeccable. Mon Range Rover a toujours été entretenu avec le plus grand soin. Je recommande vivement Luxury Garage à tous les amateurs de belles voitures."</p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card bg-gray-900 rounded-lg p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Client" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Thomas Leroy</h4>
+                            <div class="flex text-amber-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">"En tant que collectionneur, je suis particulièrement exigeant. Luxury Garage a su répondre à toutes mes attentes avec une sélection de véhicules rares et un service sur mesure. Un grand merci à André Pascal et son équipe."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">NOUS CONTACTER</h2>
+                    <p class="text-gray-700 mb-8">Notre équipe est à votre disposition pour répondre à toutes vos questions et vous accompagner dans votre projet automobile.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-black text-amber-500 p-3 rounded-full mr-4">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold mb-1">ADRESSE</h4>
+                                <p class="text-gray-700">Boulevard Charles de Gaulle, 92</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-black text-amber-500 p-3 rounded-full mr-4">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold mb-1">TÉLÉPHONE</h4>
+                                <p class="text-gray-700">33 63 45 67 89</p>
+                                <p class="text-gray-700">06 12 34 56 78</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-black text-amber-500 p-3 rounded-full mr-4">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold mb-1">EMAIL</h4>
+                                <p class="text-gray-700">contact@luxurygarage.fr</p>
+                                <p class="text-gray-700">commercial@luxurygarage.fr</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-black text-amber-500 p-3 rounded-full mr-4">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold mb-1">HORAIRES</h4>
+                                <p class="text-gray-700">Lundi - Vendredi : 9h - 19h</p>
+                                <p class="text-gray-700">Samedi : 10h - 18h</p>
+                                <p class="text-gray-700">Dimanche : Sur rendez-vous</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="font-bold mb-4">SUIVEZ-NOUS</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-black text-white hover:bg-amber-500 w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="bg-black text-white hover:bg-amber-500 w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="bg-black text-white hover:bg-amber-500 w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="bg-black text-white hover:bg-amber-500 w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <div class="bg-gray-100 rounded-lg p-8">
+                        <h3 class="text-2xl font-bold mb-6">ENVOYEZ-NOUS UN MESSAGE</h3>
+                        <form>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label for="name" class="block text-gray-700 mb-2">Nom complet</label>
+                                    <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-gray-700 mb-2">Email</label>
+                                    <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                </div>
+                            </div>
+                            <div class="mb-6">
+                                <label for="subject" class="block text-gray-700 mb-2">Sujet</label>
+                                <input type="text" id="subject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
+                            </div>
+                            <div class="mb-6">
+                                <label for="message" class="block text-gray-700 mb-2">Message</label>
+                                <textarea id="message" rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-black hover:bg-amber-500 text-white hover:text-black font-bold py-3 px-6 rounded-lg transition duration-300">ENVOYER LE MESSAGE</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <div class="h-96 w-full">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2626.09113657962!2d2.253815315672872!3d48.84622297928538!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e67ac6f809c9a9%3A0x1d5e5e1d5e5e1d5e!2sBoulevard%20Charles%20de%20Gaulle%2C%2092!5e0!3m2!1sfr!2sfr!4v1620000000000!5m2!1sfr!2sfr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i class="fas fa-car text-2xl text-amber-500"></i>
+                        <h2 class="text-2xl font-bold">LUXURY <span class="text-amber-500">GARAGE</span></h2>
+                    </div>
+                    <p class="text-gray-400 mb-4">Le garage automobile de référence pour les véhicules de prestige depuis 1998.</p>
+                    <p class="text-gray-400">Fondé par Millot André Pascal.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">LIENS RAPIDES</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#accueil" class="text-gray-400 hover:text-amber-500 transition">Accueil</a></li>
+                        <li><a href="#vehicules" class="text-gray-400 hover:text-amber-500 transition">Véhicules</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-amber-500 transition">Services</a></li>
+                        <li><a href="#pieces" class="text-gray-400 hover:text-amber-500 transition">Pièces</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-amber-500 transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">NOS SERVICES</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Vente de véhicules</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Entretien & Réparation</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Expertise automobile</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Financement</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-amber-500 transition">Garanties étendues</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">NEWSLETTER</h3>
+                    <p class="text-gray-400 mb-4">Abonnez-vous pour recevoir nos offres exclusives.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Votre email" class="px-4 py-2 rounded-l-lg w-full text-black focus:outline-none">
+                        <button type="submit" class="bg-amber-500 hover:bg-amber-600 text-black px-4 py-2 rounded-r-lg transition duration-300">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2023 Luxury garage. droits réservés.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-amber-500 transition">Mentions légales</a>
+                    <a href="#" class="text-gray-400 hover:text-amber-500 transition">Politique de confidentialité</a>
+                    <a href="#" class="text-gray-400 hover:text-amber-500 transition">Conditions générales</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+        
+        // Add fade-in animation when scrolling
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const fadeInOnScroll = () => {
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementTop < windowHeight - 100) {
+                    element.style.opacity = '1';
+                }
+            });
+        };
+        
+        // Set initial state
+        fadeElements.forEach(element => {
+            element.style.opacity = '0';
+        });
+        
+        // Add scroll event listener
+        window.addEventListener('scroll', fadeInOnScroll);
+        window.addEventListener('load', fadeInOnScroll);
+    </script>
+</body>
+</html>
